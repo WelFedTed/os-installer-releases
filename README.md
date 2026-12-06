@@ -144,4 +144,4 @@ Found a bug or have an idea? [Open an issue](https://github.com/WelFedTed/os-ins
   <img alt="#MadeWithSlint" src="docs/MadeWithSlint-logo-whitebg.png" width="160">
 </picture></a>
 
-OS Installer is not open source; the source code is not published. It is built with [Slint](https://slint.dev), and carries the Cascadia Mono font (SIL Open Font License). Copyright © 2026 WelFedTed. All rights reserved.
+OS Installer is not open source; the source code is not published. It is built with [Slint](https://slint.dev), and carries the Cascadia Mono font (SIL Open Font License). © 2026 Bashful Buck. All rights reserved.
