@@ -130,7 +130,9 @@ When the app starts, it asks GitHub whether a newer version is out. If one is, a
 
 ## Privacy
 
-Everything happens on your PC. There is no telemetry and no account. The only thing the app sends anywhere is the update check: a request to GitHub for the latest release of this repository (turn it off in Settings).
+Everything happens on your PC. There is no telemetry and no account. The app sends only two things: the update check, a request to GitHub for the latest release of this repository (turn it off in Settings), and crash reports, **only if you turn them on** in Settings > Privacy.
+
+A crash report has the app's version, how long it had been running and which steps it had started; the version of Windows or WinPE, the processor type, and the graphics card and its driver's version; and the error and where it happened: places in OS Installer's code, and the file names (without folders) of the Windows components and other libraries involved. It never has names, your files, your drives, addresses, or an ID of you or your PC. After a crash the report is kept on your PC, ten at most, and sent to the app's own crash server the next time the app starts (in WinPE it is lost if the PC restarts first). Like any website, the server sees your IP address while it receives a report; it is not in the report. Turning the setting off deletes reports that haven't been sent, and while it is off nothing is saved or sent.
 
 ## Feedback
 
